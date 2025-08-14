@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lottie Animation</title>
+    
+    <!-- This script loads the dotlottie-wc web component player from the LottieFiles CDN. -->
+    <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.6.2/dist/dotlottie-wc.js" type="module"></script>
+    
+    <style>
+        /* Basic styling to center the animation on the page */
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+            font-family: sans-serif;
+            flex-direction: column;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>My Lottie Animation</h1>
+
+    <!-- 
+      This is the custom HTML element for the Lottie animation.
+      - src: The URL of the animation file.
+      - style: Sets the size of the animation.
+      - speed: Controls the playback speed (1 is normal).
+      - autoplay: Makes the animation start automatically.
+      - loop: Makes the animation repeat continuously.
+    -->
+    <dotlottie-wc 
+        src="https://lottie.host/0b31fb26-a228-4360-8a85-01b3571c588c/7gOQN60mPm.lottie" 
+        style="width: 300px; height: 300px" 
+        speed="1" 
+        autoplay 
+        loop>
+    </dotlottie-wc>
+
+</body>
+</html>
